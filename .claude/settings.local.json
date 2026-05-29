@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(msbuild BLogicPOS7SupportTool.csproj /p:Configuration=Debug /nologo /v:minimal)"
+    ]
+  }
+}
